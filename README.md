@@ -23,3 +23,5 @@ Se identificaron tendencias valiosas como:
 - Tienda más rentable potencialmente
 
 
+📌 Notebook en Google Colab:
+https://colab.research.google.com/drive/1NeMJkuOrXbZ9iQrYWTFahJLyb3VSAlxP#scrollTo=0tSdCie9ZQlt
